@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Resume and portfolio of Durka Devi M, B.Sc. Computer Science student at PSGR Krishnammal College for Women, Coimbatore.">
+<title>Durka Devi M | Computer Science Portfolio</title>
+<style>
+:root{--navy:#101d30;--navy2:#1a2d45;--ink:#233247;--muted:#69788b;--line:#e3e9ef;--pale:#eef3f8;--blue:#567da3;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f0f3f7;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.65}
+a{color:inherit}
+.site{width:min(1160px,calc(100% - 36px));margin:30px auto;background:#fff;box-shadow:0 24px 70px rgba(16,29,48,.11);border:1px solid #e7ecf1}
+.topline{height:6px;background:linear-gradient(90deg,#101d30,#567da3,#b7c9d9)}
+.layout{display:grid;grid-template-columns:285px 1fr;min-height:100vh}
+aside{background:var(--navy);color:#fff;padding:38px 27px;display:flex;flex-direction:column}
+.monogram{width:64px;height:64px;border:1px solid #7589a0;border-radius:50%;display:grid;place-items:center;font:1.3rem Georgia,serif;letter-spacing:.08em;color:#e6edf5;margin-bottom:24px}
+.name-side{font:500 1.75rem/1.15 Georgia,serif;margin:0;color:#fff}
+.role-side{color:#c6d2df;font-size:.9rem;margin:10px 0 0}
+.rule{height:1px;background:#34485f;margin:24px 0 0}
+.side-label{font-size:.67rem;letter-spacing:.18em;text-transform:uppercase;color:#aabbd0;font-weight:800;margin:25px 0 9px}
+.side-text{font-size:.86rem;color:#d9e2eb;margin:0}
+.side-text+.side-text{margin-top:5px}
+.side-link{color:#fff;text-decoration:none;border-bottom:1px solid #8195aa;padding-bottom:2px;font-size:.86rem;overflow-wrap:anywhere;width:max-content;max-width:100%}
+.side-link:hover{color:#c9dced}
+.side-skills{display:flex;flex-wrap:wrap;gap:7px}
+.side-chip{font-size:.75rem;color:#e7eef6;border:1px solid #40536a;padding:5px 9px;border-radius:3px;background:#1a2d44}
+main{padding:42px 52px 48px;min-width:0}
+nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:17px;padding:0 0 16px;border-bottom:1px solid var(--line);margin-bottom:31px}
+nav a{text-decoration:none;font-size:.72rem;font-weight:800;letter-spacing:.07em;color:var(--muted)}
+nav a:hover{color:var(--blue)}
+.hero{padding:4px 0 28px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--blue);margin:0 0 10px}
+h1{font:500 clamp(2.45rem,5vw,3.75rem)/1.05 Georgia,serif;letter-spacing:-.04em;color:var(--navy);margin:0}
+.hero-sub{font-size:1rem;color:var(--muted);margin:13px 0 0}
+.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{border:1px solid var(--navy);padding:9px 14px;text-decoration:none;font-size:.8rem;font-weight:750;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-light{background:#fff;color:var(--navy)}
+section{padding:25px 0;border-bottom:1px solid var(--line);scroll-margin-top:18px}
+section:last-child{border:0}
+.heading{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+.number{font-size:.68rem;color:#91a0b0;font-weight:850;letter-spacing:.12em}
+h2{font:500 1.48rem Georgia,serif;color:var(--navy);margin:0}
+p{font-size:.91rem;color:#536276;margin:0}
+.edu,.project-placeholder{border:1px solid var(--line);padding:16px 18px;background:#fbfcfd}
+.strong{font-size:.95rem;font-weight:800;color:var(--navy)}
+.meta{font-size:.84rem;color:var(--muted);margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{border:1px solid var(--line);padding:13px 14px;background:#fff;min-height:74px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:#b8c9d9}
+.card-title{font-size:.88rem;color:var(--navy);font-weight:800}
+.card-sub{font-size:.77rem;color:var(--muted);margin-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.tag{padding:7px 11px;background:var(--pale);color:#365573;border:1px solid #e1e9f0;font-size:.82rem;font-weight:750;border-radius:3px}
+.soft-tags .tag{background:#f7f8fa;color:#46576a;border-color:#e7ebf0}
+.section-note{font-size:.78rem;color:#8793a1;margin-top:10px}
+.connect{border:1px solid var(--line);background:#f8fafc;padding:17px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.connect p{font-size:.87rem}
+.connect a{background:var(--navy);color:white;text-decoration:none;padding:9px 13px;font-size:.78rem;font-weight:800;white-space:nowrap}
+footer{text-align:center;padding:16px;color:#8b97a5;background:#f8fafc;border-top:1px solid var(--line);font-size:.75rem}
+.fade{animation:appear .65s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{padding:30px 7%;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.monogram,.name-side,.role-side,.rule{grid-column:1/-1}.monogram{margin-bottom:8px}.side-label{margin-top:20px}main{padding:32px 7%}nav{justify-content:flex-start}}
+@media(max-width:520px){.site{width:100%;margin:0;border:0}.layout{min-height:100vh}aside{display:block}.side-label{margin-top:20px}main{padding:27px 7%}nav{gap:12px}nav a{font-size:.66rem}.cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{animation:none}*{transition:none!important}}
+@media print{body{background:#fff}.site{width:100%;margin:0;border:0;box-shadow:none}.layout{grid-template-columns:245px 1fr}nav,.buttons{display:none}aside,.topline{print-color-adjust:exact;-webkit-print-color-adjust:exact}section,.edu,.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="site">
+<div class="topline"></div>
+<div class="layout">
+<aside>
+  <div class="monogram" aria-hidden="true">DD</div>
+  <h2 class="name-side">Durka Devi M</h2>
+  <p class="role-side">B.Sc. Computer Science Student</p>
+  <div class="rule"></div>
+  <p class="side-label">Location</p>
+  <p class="side-text">Coimbatore, Tamil Nadu, India</p>
+  <p class="side-label">Education</p>
+  <p class="side-text">PSGR Krishnammal College for Women</p>
+  <p class="side-text">B.Sc. Computer Science · Second Year</p>
+  <p class="side-label">Technical Skills</p>
+  <div class="side-skills">
+    <span class="side-chip">C Programming</span><span class="side-chip">SQL</span>
+    <span class="side-chip">Power BI</span><span class="side-chip">MS Office</span>
+  </div>
+  <p class="side-label">LinkedIn</p>
+  <a class="side-link" href="https://www.linkedin.com/in/durka-devi-m-313bb53b1/" target="_blank" rel="noopener noreferrer">View Professional Profile ↗</a>
+</aside>
+
+<main>
+<nav aria-label="Main navigation">
+  <a href="#about">ABOUT</a><a href="#education">EDUCATION</a><a href="#technical">TECHNICAL</a>
+  <a href="#exploring">EXPLORING</a><a href="#soft">SOFT SKILLS</a><a href="#learning">LEARNING</a><a href="#contact">CONTACT</a>
+</nav>
+
+<div class="hero fade">
+  <p class="eyebrow">Personal Resume · Portfolio</p>
+  <h1>Durka Devi M</h1>
+  <p class="hero-sub">Computer Science Student · Curious Learner · Aspiring Professional</p>
+  <div class="buttons">
+    <button class="btn btn-dark" onclick="window.print()">Download Resume · PDF</button>
+    <a class="btn btn-light" href="https://www.linkedin.com/in/durka-devi-m-313bb53b1/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+  </div>
+</div>
+
+<section id="about" class="fade">
+  <div class="heading"><span class="number">01</span><h2>About Me</h2></div>
+  <p>I am a second-year B.Sc. Computer Science student with an interest in technology and continuous learning. I am building my foundation in programming, databases and data-related tools through academic learning and online courses. I enjoy exploring new concepts, improving my problem-solving approach and developing skills that will help me grow in the field of computer science.</p>
+</section>
+
+<section id="education" class="fade">
+  <div class="heading"><span class="number">02</span><h2>Education</h2></div>
+  <div class="edu">
+    <div class="strong">Bachelor of Science in Computer Science</div>
+    <div class="meta">Second Year · Undergraduate</div>
+    <div class="meta">PSGR Krishnammal College for Women</div>
+    <div class="meta">Coimbatore, Tamil Nadu, India</div>
+  </div>
+</section>
+
+<section id="technical" class="fade">
+  <div class="heading"><span class="number">03</span><h2>Technical Skills</h2></div>
+  <div class="cards">
+    <div class="card"><div class="card-title">C Programming</div><div class="card-sub">Programming language</div></div>
+    <div class="card"><div class="card-title">SQL</div><div class="card-sub">Database query language</div></div>
+    <div class="card"><div class="card-title">Power BI</div><div class="card-sub">Data visualisation tool</div></div>
+    <div class="card"><div class="card-title">Microsoft Office</div><div class="card-sub">Productivity applications</div></div>
+  </div>
+</section>
+
+<section id="exploring" class="fade">
+  <div class="heading"><span class="number">04</span><h2>Currently Exploring</h2></div>
+  <p>Areas I am interested in learning and developing further:</p>
+  <div class="tags">
+    <span class="tag">Python Programming</span>
+    <span class="tag">Artificial Intelligence</span>
+    <span class="tag">Problem Solving</span>
+    <span class="tag">Programming Fundamentals</span>
+  </div>
+  <p class="section-note">These are learning goals and areas of exploration, not claims of completed proficiency.</p>
+</section>
+
+<section id="soft" class="fade">
+  <div class="heading"><span class="number">05</span><h2>Soft Skills</h2></div>
+  <div class="tags soft-tags">
+    <span class="tag">Time Management</span>
+    <span class="tag">Communication Skills</span>
+    <span class="tag">Teamwork</span>
+    <span class="tag">Adaptability</span>
+    <span class="tag">Quick Learning</span>
+    <span class="tag">Self-Motivation</span>
+  </div>
+</section>
+
+<section id="learning" class="fade">
+  <div class="heading"><span class="number">06</span><h2>Certifications &amp; Learning</h2></div>
+  <p>Continuing to build knowledge through online learning platforms:</p>
+  <div class="tags">
+    <span class="tag">Coursera</span><span class="tag">UiPath</span><span class="tag">NPTEL</span>
+  </div>
+</section>
+
+<section id="contact" class="fade">
+  <div class="heading"><span class="number">07</span><h2>Connect With Me</h2></div>
+  <div class="connect">
+    <p>For professional networking and updates, visit my LinkedIn profile.</p>
+    <a href="https://www.linkedin.com/in/durka-devi-m-313bb53b1/" target="_blank" rel="noopener noreferrer">Visit LinkedIn ↗</a>
+  </div>
+</section>
+</main>
+</div>
+<footer>© 2026 Durka Devi M · Personal Resume Website</footer>
+</div>
+</body>
+</html>
